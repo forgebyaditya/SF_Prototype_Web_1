@@ -23,7 +23,7 @@ A responsive event website built for **Kharagpur Blockchain Society Web Team Sel
 ## Technologies Used
 - **HTML5** (semantic landmarks and accessible ARIA attributes)
 - **CSS3** (custom properties, Grid, Flexbox, responsive breakpoints, corner-bracket framing)
-- **Vanilla JavaScript (ES6+)** (HTML5 Canvas dragon animation, DOM filtering, form validation, `localStorage` theme persistence)
+- **JavaScript (ES6+)** (HTML5 Canvas dragon animation, DOM filtering, form validation, `localStorage` theme persistence)
 
 ## Running Locally
 
